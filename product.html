@@ -350,6 +350,14 @@
     } else {
       document.title = p.name + ' | Fortune Tiles & Pavers';
 
+      // Per-product description and canonical URL for search engines
+      const metaDesc = document.querySelector('meta[name="description"]');
+      if (metaDesc) metaDesc.setAttribute('content', p.shortDesc + ' Manufactured in Vadodara, Gujarat by Fortune Tiles & Pavers.');
+      const canon = document.createElement('link');
+      canon.rel  = 'canonical';
+      canon.href = 'https://www.fortunepavers.com/product.html?id=' + encodeURIComponent(id);
+      document.head.appendChild(canon);
+
       // Basic fields
       document.getElementById('pdTitle').textContent        = p.name;
       document.getElementById('pdCategory').textContent     = p.category;
