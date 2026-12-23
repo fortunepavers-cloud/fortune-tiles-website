@@ -2171,3 +2171,8 @@ a.lp-card:hover { transform: translateY(-4px); }
 .lp-home-links { text-align: center; margin-top: 40px; color: var(--text-muted); font-size: 0.95rem; }
 .lp-home-links a { color: var(--primary); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 .lp-home-links a:hover { color: var(--accent); }
+
+/* Landing page bullet list (grass pavers section) */
+.lp-list { margin: 0 0 14px; display: flex; flex-direction: column; gap: 8px; }
+.lp-list li { position: relative; padding-left: 22px; color: var(--text-muted); font-size: 0.98rem; }
+.lp-list li::before { content: ""; position: absolute; left: 4px; top: 0.6em; width: 7px; height: 7px; border-radius: 50%; background: var(--accent, #e67e22); }
