@@ -282,7 +282,7 @@ const PRODUCTS = {
       'Reduces construction dead load',
       'Good thermal insulation properties',
       'Fast and easy to lay',
-      'Available in standard sizes',
+      'Standard 400×200×200 mm (16×8×8 inch) size',
       'Cost-effective construction solution',
     ],
     applications: [
