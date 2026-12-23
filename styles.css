@@ -2052,3 +2052,26 @@ img { max-width: 100%; display: block; -webkit-user-drag: none; user-drag: none;
   .pd-where-item:last-child { border-bottom: none; }
   .pd-side-btn { display: none; }
 }
+
+/* ===== PHONE LINKS + GOOGLE REVIEW BUTTON ===== */
+.footer-contact-item p a,
+.contact-info-item p a { color: inherit; transition: color 0.2s; }
+.footer-contact-item p a:hover,
+.contact-info-item p a:hover { color: var(--accent); }
+.contact-map-link + .contact-map-link { margin-left: 14px; }
+
+.review-google-btn {
+  display: inline-flex; align-items: center; gap: 8px;
+  margin-top: 16px; padding: 9px 16px; border-radius: 10px;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.12);
+  color: #fff; font-size: 0.82rem; font-weight: 600;
+  transition: var(--transition);
+}
+.review-google-btn .fa-google { color: #4d9de0; }
+.review-google-stars { display: inline-flex; gap: 2px; color: #f5b301; font-size: 0.7rem; }
+.review-google-btn:hover {
+  transform: translateY(-2px);
+  background: rgba(255,255,255,0.12);
+  border-color: #f5b301;
+}
