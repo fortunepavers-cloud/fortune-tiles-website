@@ -249,7 +249,8 @@ document.querySelectorAll('.product-card, .info-card, .app-card, .person-card').
 });
 
 // ===== PRODUCT QUOTE BUTTONS =====
-document.querySelectorAll('.product-card').forEach(card => {
+// Cards that are already links (landing pages) carry their own "View details".
+document.querySelectorAll('.product-card:not(a)').forEach(card => {
   const btn = document.createElement('a');
   btn.className = 'product-quote-btn';
   btn.innerHTML = 'View Details <i class="fa-solid fa-arrow-right"></i>';

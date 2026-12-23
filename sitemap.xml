@@ -4,87 +4,107 @@
   <!-- Main pages -->
   <url>
     <loc>https://www.fortunepavers.com/</loc>
-    <lastmod>2026-05-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://www.fortunepavers.com/contact.html</loc>
-    <lastmod>2026-05-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.8</priority>
+  </url>
+
+  <!-- Vadodara landing pages -->
+  <url>
+    <loc>https://www.fortunepavers.com/paver-block-vadodara.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.fortunepavers.com/fly-ash-bricks-vadodara.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
   </url>
 
   <!-- Product pages -->
   <url>
     <loc>https://www.fortunepavers.com/product.html?id=vibro-brick-paver</loc>
-    <lastmod>2026-05-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.fortunepavers.com/product.html?id=vibro-unipaver</loc>
-    <lastmod>2026-05-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.fortunepavers.com/product.html?id=vibro-square-150</loc>
-    <lastmod>2026-05-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.fortunepavers.com/product.html?id=vibro-square-200</loc>
-    <lastmod>2026-05-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.fortunepavers.com/product.html?id=rubbermould-square</loc>
-    <lastmod>2026-05-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.fortunepavers.com/product.html?id=rubbermould-square-200</loc>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.fortunepavers.com/product.html?id=rubbermould-unipaver</loc>
-    <lastmod>2026-05-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.fortunepavers.com/product.html?id=chequered-tiles</loc>
-    <lastmod>2026-05-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.fortunepavers.com/product.html?id=hollow-block</loc>
-    <lastmod>2026-05-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.fortunepavers.com/product.html?id=solid-block</loc>
-    <lastmod>2026-05-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.fortunepavers.com/product.html?id=kerbstone</loc>
-    <lastmod>2026-05-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.fortunepavers.com/product.html?id=grass-pavers</loc>
-    <lastmod>2026-05-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.fortunepavers.com/product.html?id=flyash-bricks</loc>
-    <lastmod>2026-05-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
