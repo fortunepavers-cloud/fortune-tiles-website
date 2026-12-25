@@ -399,13 +399,13 @@ const PRODUCTS = {
     removeBg: true,
     highlights: [
       { label: 'Length',    value: '230', unit: 'mm' },
-      { label: 'Height',    value: '70',  unit: 'mm' },
-      { label: 'Width',     value: '110', unit: 'mm' },
+      { label: 'Height',    value: '75',  unit: 'mm' },
+      { label: 'Width',     value: '100', unit: 'mm' },
     ],
     shortDesc: 'High-strength eco-friendly bricks made from fly ash with low water absorption and thermal insulation.',
     description: 'Fortune Fly Ash Bricks are manufactured using industrial fly ash, making them an eco-friendly alternative to traditional clay bricks. They offer superior strength, lower water absorption and better thermal insulation — contributing to greener, more energy-efficient construction.',
     specs: [
-      ['Size',               '230×110×70 mm'],
+      ['Size',               '9×4×3 inch (230×100×75 mm)'],
       ['Type',               'Fly Ash Composite'],
       ['Thermal Insulation', 'Superior to clay bricks'],
       ['Application',        'Walls, Partitions, General Construction'],
