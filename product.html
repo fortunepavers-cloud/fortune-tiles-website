@@ -96,6 +96,7 @@
         <span class="pd-cat-badge" id="pdCategory"></span>
         <h1 class="pd-name" id="pdTitle">Loading...</h1>
         <p class="pd-desc" id="pdDescription"></p>
+        <p class="pd-desc" id="pdGuideLink" style="display:none"></p>
         <!-- Primary CTAs -->
         <div class="pd-cta">
           <a href="#" id="pdWhatsapp" target="_blank" class="pd-btn-whatsapp">
@@ -369,6 +370,23 @@
       document.getElementById('pdCategory').textContent     = p.category;
       document.getElementById('breadcrumbName').textContent = p.name;
       document.getElementById('pdDescription').textContent  = p.description;
+
+      // Link to the full product guide page (sizes, uses, FAQs)
+      const GUIDES = {
+        'Vibro Compaction': ['paver-block-vadodara.html', 'paver blocks in Vadodara'],
+        'Rubbermould':      ['rubber-mould-paver-block-vadodara.html', 'rubber mould pavers in Vadodara'],
+        'Tiles':            ['chequered-tiles-vadodara.html', 'chequered tiles in Vadodara'],
+        'Blocks':           ['hollow-solid-concrete-blocks-vadodara.html', 'hollow and solid blocks in Vadodara'],
+        'Kerbs':            ['kerb-stone-vadodara.html', 'kerb stones in Vadodara'],
+        'Specialty':        ['grass-pavers-vadodara.html', 'grass pavers in Vadodara'],
+        'Eco':              ['fly-ash-bricks-vadodara.html', 'fly ash bricks in Vadodara'],
+      };
+      const guide = GUIDES[p.category];
+      if (guide) {
+        const gl = document.getElementById('pdGuideLink');
+        gl.innerHTML = 'Full guide, uses and FAQs: <a href="' + guide[0] + '" style="color:var(--primary);font-weight:600">' + guide[1] + '</a>';
+        gl.style.display = 'block';
+      }
 
       // Image or icon
       const wrap = document.getElementById('pdImageWrap');
