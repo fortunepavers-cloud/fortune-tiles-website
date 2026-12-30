@@ -2184,3 +2184,11 @@ a.lp-card:hover { transform: translateY(-4px); }
 [lang="gu"] p { font-size: 1rem; line-height: 1.9; color: var(--text-muted); }
 [lang="gu"] p strong { color: var(--text); font-weight: 600; }
 [lang="gu"] a[href^="tel"] { white-space: nowrap; }
+/* Gujarati folded strip */
+.gu-strip { padding: 14px 0; border-top: 1px solid var(--border); background: #fff; }
+.gu-details summary { list-style: none; cursor: pointer; text-align: center; font-size: 0.85rem; color: var(--text-muted); padding: 6px 0; }
+.gu-details summary::-webkit-details-marker { display: none; }
+.gu-details summary span { font-family: 'Inter', sans-serif; }
+.gu-details summary:hover { color: var(--primary); }
+.gu-details[open] summary { margin-bottom: 14px; }
+.gu-title { font-size: 1.25rem; font-weight: 700; color: var(--text); margin-bottom: 12px; line-height: 1.5; }
