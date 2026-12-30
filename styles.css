@@ -2176,3 +2176,11 @@ a.lp-card:hover { transform: translateY(-4px); }
 .lp-list { margin: 0 0 14px; display: flex; flex-direction: column; gap: 8px; }
 .lp-list li { position: relative; padding-left: 22px; color: var(--text-muted); font-size: 0.98rem; }
 .lp-list li::before { content: ""; position: absolute; left: 4px; top: 0.6em; width: 7px; height: 7px; border-radius: 50%; background: var(--accent, #e67e22); }
+
+/* ===== Gujarati sections ===== */
+[lang="gu"] { font-family: 'Noto Sans Gujarati', 'Inter', sans-serif; }
+[lang="gu"] .section-title { font-family: 'Noto Sans Gujarati', sans-serif; font-size: clamp(1.4rem, 2.6vw, 1.9rem); font-weight: 700; line-height: 1.5; }
+[lang="gu"] .section-tag { font-family: 'Noto Sans Gujarati', sans-serif; letter-spacing: 0; }
+[lang="gu"] p { font-size: 1rem; line-height: 1.9; color: var(--text-muted); }
+[lang="gu"] p strong { color: var(--text); font-weight: 600; }
+[lang="gu"] a[href^="tel"] { white-space: nowrap; }
